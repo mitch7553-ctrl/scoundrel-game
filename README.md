@@ -23,4 +23,4 @@ Select three cards, then choose **Face selected** to resolve them in order. Or c
 - `index.html` — accessible page structure, game controls, action log, and rules/game-over dialogs.
 - `css/styles.css` — responsive visual design, card styling, dialogs, motion, and reduced-motion support.
 - `js/game.js` — deck setup and Fisher–Yates shuffle, rules and turn flow, rendering, loss details, local-storage persistence.
-- `assets/` — card artwork: hearts use `heart.jpg`; clubs and spades use tiers 1/2/3 for values 2–5, 6–10, and J–A; diamonds use tiers 1/2/3 for values 2–4, 5–7, and 8–10.
+- `assets/` — `favicon.svg` for the browser tab and card artwork: hearts use `heart.jpg`; clubs and spades use tiers 1/2/3 for values 2–5, 6–10, and J–A; diamonds use tiers 1/2/3 for values 2–4, 5–7, and 8–10.
